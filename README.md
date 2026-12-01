@@ -6,11 +6,12 @@
 
 <p align="center">Your Valorant rank, stats, shop, night market and inventory on your PC and your phone, without opening the game.</p>
 
-[insert img of the Stats page (the home page) here]
+<img width="957" height="544" alt="image" src="https://github.com/user-attachments/assets/5574c3e7-cabc-4e6e-8494-f46dae8bea56" />
+
 
 ## What it does
 
-**Stats** (the page the app opens on)
+**Stats**
 
 - **Your rank:** rank, RR and the RR you gained or lost in your last ranked game, plus wins, ranked games and your peak rank this act.
 - **Every game mode:** pick Competitive, Unrated, Swiftplay, Premier, Spike Rush, Deathmatch, Team Deathmatch, Escalation, Replication or all modes. You see K/D, win rate, combat score, headshot %, KDA and damage per round from your last 20 games, your last 10 results and your most played agents.
@@ -45,13 +46,17 @@
 
 <img width="2544" height="1364" alt="image" src="https://github.com/user-attachments/assets/3617d530-0955-4d0f-9a4b-8bf8000ac68a" />
 
-[insert img of match history with a scoreboard open here]
+<img width="940" height="443" alt="image" src="https://github.com/user-attachments/assets/e84ba08d-21bf-436b-92cf-992756ad9afb" />
 
-[insert img of the 2D replay here]
 
-[insert img of the Accessories page with the big preview here]
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/98eecee4-5a76-44dc-8475-56f8b75d2232" />
 
-[insert img of the inventory page with the player card and spray wheel here]
+
+<img width="959" height="544" alt="image" src="https://github.com/user-attachments/assets/d0f28204-4ddf-4ea9-a837-9ab402c1a1dc" />
+
+
+<img width="959" height="545" alt="image" src="https://github.com/user-attachments/assets/957cb3c2-c27c-40ce-8655-bd6d0202a8af" />
+
 
 ## Getting around
 
