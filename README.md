@@ -44,7 +44,8 @@
 - **Automatic updates:** the app tells you when a new version is out and installs it for you.
 - **Fast:** everything loads in the background when you open the app, so every page opens instantly.
 
-<img width="2544" height="1364" alt="image" src="https://github.com/user-attachments/assets/3617d530-0955-4d0f-9a4b-8bf8000ac68a" />
+<img width="959" height="545" alt="image" src="https://github.com/user-attachments/assets/f6b5bbf7-bd58-40a7-8342-e3f68e2df370" />
+
 
 <img width="940" height="443" alt="image" src="https://github.com/user-attachments/assets/e84ba08d-21bf-436b-92cf-992756ad9afb" />
 
@@ -105,7 +106,8 @@ After an update, the app offers to show you what's new. You can see it again any
 2. Press **F12**, open **Application** (**Storage** in Firefox), then **Cookies** and `https://auth.riotgames.com`.
 3. Copy the value of the cookie named `ssid` and paste it into the app.
 
-<img width="1151" height="754" alt="image" src="https://github.com/user-attachments/assets/e6e43011-99b0-4f8a-ad3e-ae1dcf459d4b" />
+<img width="959" height="545" alt="image" src="https://github.com/user-attachments/assets/d9649aad-4b61-40f3-b088-78344aa849bb" />
+
 
 
 > [!WARNING]
